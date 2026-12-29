@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.secret_key
+mess.db
+mess.db-wal
+mess.db-shm
+backups/
+logs/

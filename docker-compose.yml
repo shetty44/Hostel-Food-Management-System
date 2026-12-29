@@ -1,0 +1,15 @@
+services:
+  mess:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - mess-data:/data   # database, backups, logs and the secret key live here
+volumes:
+  mess-data:

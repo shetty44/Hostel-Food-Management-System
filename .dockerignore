@@ -1,0 +1,9 @@
+venv
+.venv
+__pycache__
+*.pyc
+.env
+mess.db
+backups
+logs
+.git
